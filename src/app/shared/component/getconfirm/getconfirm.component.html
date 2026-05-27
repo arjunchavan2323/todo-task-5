@@ -1,0 +1,11 @@
+
+
+
+<mat-card>
+    <p>{{getmsg ||'are sure delete data form data base'}}</p>
+    <div class="d-flex justify-content-between">
+        <button mat-raised-button (click)="onclose(true)" color="primary">Yes</button>
+        <button mat-raised-button (click)="onclose(false)" color="primary">No</button>
+
+    </div>
+</mat-card>

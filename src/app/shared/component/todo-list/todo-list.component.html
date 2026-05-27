@@ -1,0 +1,17 @@
+<ul class="list-group" *ngIf="gettodos.length >0 ;else todosss">
+    <li class="list-group-item d-flex justify-content-between" *ngFor="let todo of gettodos; TrackBy : trackbytodo"  >
+        <span>{{todo.TodoItem}}</span>
+        <div>
+            <button mat-mini-fab color="primary" (click)="onedit(todo)">
+                <mat-icon>edit</mat-icon>
+            </button>
+            <button (click)="onremove(todo.TodoId)" mat-mini-fab class="ml-2" color="accent">
+                <mat-icon>delete</mat-icon>
+            </button>
+        </div>
+    </li>
+</ul>
+
+<ng-template #todosss>
+    <p class="alert alert-danger">Pls enter valid Todo !!!</p>
+</ng-template>
